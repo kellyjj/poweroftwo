@@ -1,0 +1,14 @@
+/home/kellyj/Programming/csharp/poweroftwo/poweroftwo/bin/Debug/net8.0/poweroftwo
+/home/kellyj/Programming/csharp/poweroftwo/poweroftwo/bin/Debug/net8.0/poweroftwo.deps.json
+/home/kellyj/Programming/csharp/poweroftwo/poweroftwo/bin/Debug/net8.0/poweroftwo.runtimeconfig.json
+/home/kellyj/Programming/csharp/poweroftwo/poweroftwo/bin/Debug/net8.0/poweroftwo.dll
+/home/kellyj/Programming/csharp/poweroftwo/poweroftwo/bin/Debug/net8.0/poweroftwo.pdb
+/home/kellyj/Programming/csharp/poweroftwo/poweroftwo/obj/Debug/net8.0/poweroftwo.GeneratedMSBuildEditorConfig.editorconfig
+/home/kellyj/Programming/csharp/poweroftwo/poweroftwo/obj/Debug/net8.0/poweroftwo.AssemblyInfoInputs.cache
+/home/kellyj/Programming/csharp/poweroftwo/poweroftwo/obj/Debug/net8.0/poweroftwo.AssemblyInfo.cs
+/home/kellyj/Programming/csharp/poweroftwo/poweroftwo/obj/Debug/net8.0/poweroftwo.csproj.CoreCompileInputs.cache
+/home/kellyj/Programming/csharp/poweroftwo/poweroftwo/obj/Debug/net8.0/poweroftwo.dll
+/home/kellyj/Programming/csharp/poweroftwo/poweroftwo/obj/Debug/net8.0/refint/poweroftwo.dll
+/home/kellyj/Programming/csharp/poweroftwo/poweroftwo/obj/Debug/net8.0/poweroftwo.pdb
+/home/kellyj/Programming/csharp/poweroftwo/poweroftwo/obj/Debug/net8.0/poweroftwo.genruntimeconfig.cache
+/home/kellyj/Programming/csharp/poweroftwo/poweroftwo/obj/Debug/net8.0/ref/poweroftwo.dll
